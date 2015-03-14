@@ -1,0 +1,1 @@
+InstallingPlanigle - For those who don't want to use the hosted version of Planigle, here's how to install it on your own server.
