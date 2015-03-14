@@ -1,1 +1,1 @@
-InstallingPlanigle - For those who don't want to use the hosted version of Planigle, here's how to install it on your own server.
+[Installing Planigle](https://github.com/Planigle/planigle/wiki/Installing-Planigle) - For those who don't want to use the hosted version of Planigle, here's how to install it on your own server.
