@@ -138,8 +138,7 @@ To enable SSL for Apache:
 
 1. Edit the httpd.conf file in the apache/conf directory
 1. Uncomment the line to "LoadModule? ssl_module modules/mod_ssl.so"
-1. Uncomment the line to "Include conf/extra/httpd-ssl.conf"
-1. Generate a private key; Note: On Windows Vista, I had to run these commands from some place other than apache (i.e., my documents directory) due to permission issues
+1. Generate a private key; Note: On Windows, I had to run these commands from some place other than apache (i.e., my documents directory) due to permission issues
     openssl genrsa -rand file1:file2:file3:file4:file5 -out server.key 1024 
 
     note: file1, etc. are some random files on your system
@@ -150,7 +149,7 @@ To enable SSL for Apache:
 
 1. Create a CSR (certificate signing request)
 
-    openssl req -config "c:\program files\apache software foundation\apache2.2\conf\openssl.cnf" -new -key server.key -out server.csr 
+    openssl req -config "c:\program files\apache2.2\conf\openssl.cnf" -new -key server.key -out server.csr 
     
     Note: Country = US (or 2 letter code for your country); Common name = fully qualified domain name for server
 
@@ -159,7 +158,7 @@ To enable SSL for Apache:
     openssl x509 -req -days 60 -in server.csr -signkey server.key -out server.crt 
 
 1. Copy the server.pem and server.crt files into your apache\conf directory
-1. Edit the httpd-ssl.conf file in the apache\conf\extra directory
+1. Edit the httpd-ahssl.conf file in the apache\conf\extra directory
 1. Change the reference to server.key to server.pem
 1. Replace the general setup for the virtual host section with:
     ServerName <fullyqualified server name from above>:443 
@@ -167,6 +166,7 @@ To enable SSL for Apache:
     DocumentRoot <path>/public 
 
 1. Add the following:
+
     RewriteEngine on
     RewriteRule ^/$ http://127.0.0.1:3000/index.html [P,QSA,L]
     RewriteRule ^/(.*)$ http://127.0.0.1:3000/$1 [P,QSA,L]
