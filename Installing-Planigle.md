@@ -56,7 +56,6 @@ Add the following to your .htaccess file:
 
     cd directory
     export SECRET_KEY_BASE=<some random hex string>
-    mongrel_rails start –e production
     ruby bin/rails server -e production
     ng serve
     Test by bringing Planigle up in the browser at http://[hostname]/
