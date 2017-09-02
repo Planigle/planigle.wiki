@@ -11,4 +11,4 @@ Once we send your application id and secret, your application can have a user au
   * code=code sent as parameter
   * grant_type='authorization_code'
   * redirect_uri=redirect URL you provided
-* The access token will be in the response as access_token.  This can be used in API requests by adding it as a cookie to the request.
+* The access token will be in the response as access_token.  This can be used in API requests by adding access_token with this value as part of the request's query string (ex. ?access_token={access_token}).
