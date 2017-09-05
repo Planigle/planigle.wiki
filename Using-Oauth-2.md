@@ -12,3 +12,9 @@ Once we send your application id and secret, your application can have a user au
   * grant_type='authorization_code'
   * redirect_uri=redirect URL you provided
 * The access token will be in the response as access_token.  This can be used in API requests by adding access_token with this value as part of the request's query string (ex. ?access_token={access_token}).
+* Here are some REST based API's that can now be accessed:
+  * [https://www.planigle.com/planigle/api/stories](https://www.planigle.com/planigle/api/stories)
+  * [https://www.planigle.com/planigle/api/projects](https://www.planigle.com/planigle/api/projects)
+  * [https://www.planigle.com/planigle/api/releases](https://www.planigle.com/planigle/api/releases)
+  * [https://www.planigle.com/planigle/api/iterations](https://www.planigle.com/planigle/api/iterations)
+  * [https://www.planigle.com/planigle/api/individuals](https://www.planigle.com/planigle/api/individuals)
